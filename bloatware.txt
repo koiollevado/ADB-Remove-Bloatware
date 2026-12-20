@@ -1,0 +1,7 @@
+# Um pacote por linha
+com.facebook.katana
+com.facebook.appmanager
+com.facebook.system
+com.facebook.services
+com.sec.android.app.kidshome
+com.samsung.android.game.gamehome
